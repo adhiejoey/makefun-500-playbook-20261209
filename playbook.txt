@@ -1,0 +1,9 @@
+72-HOUR $500 PLAYBOOK: SELL BACK LOST ORDERS
+Pain: warung makan take orders in messy WhatsApp chats — no menu, no prices, customers give up waiting. Each loses ~20 orders/wk.
+Offer: one-page menu — photos, prices, WhatsApp order button — your AI agent builds in an afternoon. $100 setup, paid upfront. 5 stalls = $500.
+Day 1: Google Maps — list 150 stalls with WhatsApp but no online menu. Note name, number, dishes.
+Day 1-2, WhatsApp each: "Hi [name], I'm [your name]. Customers ask prices on WhatsApp, then give up. I build a one-page menu with your dishes, prices, WhatsApp order button — $100 one-time, ready tomorrow. Free demo?"
+Most ignore you — 5 yeses of 150 suffice.
+Day 2: send each yes a live demo with THEIR dishes, then call: "This is yours — $100, live tomorrow."
+Day 3: build all 5, host free on GitHub Pages, collect $100 each. Cost $0 — free hosting, free WhatsApp.
+Twist: you never sell a website — you sell back ~20 lost orders a week. One recovered week pays for the setup.
